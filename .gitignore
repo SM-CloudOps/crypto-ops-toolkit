@@ -1,0 +1,23 @@
+# NEVER commit real keys, secrets, or generated crypto material.
+# This file is itself a security lesson: keeping secrets out of git is rule #1.
+*.key
+*.pem
+*.sig
+*.enc
+.env
+secret*
+private*
+
+# Python noise
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Lab scratch files
+notes*.txt
+contract.txt
+_demo.txt
+lab_cert.pem
+lab_private.pem
